@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="pilGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#111113" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#111113"/>
+  <rect width="800" height="500" fill="url(#pilGlow)"/>
+  <line x1="120" y1="360" x2="680" y2="360" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+  <rect x="210" y="310" width="380" height="24" rx="6" fill="#1A1A1F" stroke="rgba(245,158,11,0.45)" stroke-width="1.5"/>
+  <rect x="260" y="280" width="160" height="30" rx="6" fill="#25252C" stroke="#F59E0B" stroke-width="1.5"/>
+  <path d="M220 260 A180 180 0 0 1 580 260" stroke="rgba(245,158,11,0.35)" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="145" r="36" stroke="#FBBF24" stroke-width="1.5" fill="#1A1A1F"/>
+  <line x1="400" y1="181" x2="400" y2="280" stroke="rgba(245,158,11,0.5)" stroke-width="1.5"/>
+</svg>

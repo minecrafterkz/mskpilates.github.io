@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="loungeGlow" cx="45%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#111113" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#111113"/>
+  <rect width="800" height="500" fill="url(#loungeGlow)"/>
+  <rect x="140" y="125" width="520" height="250" rx="14" fill="#1A1A1F" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <rect x="176" y="161" width="210" height="178" rx="8" fill="#111113" stroke="rgba(245,158,11,0.35)"/>
+  <rect x="414" y="161" width="210" height="80" rx="8" fill="#25252C"/>
+  <rect x="414" y="259" width="210" height="80" rx="8" fill="#25252C"/>
+  <circle cx="281" cy="250" r="42" stroke="#F59E0B" stroke-width="1.5"/>
+</svg>
