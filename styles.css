@@ -98,6 +98,7 @@
 html {
   scroll-behavior: smooth;
   color-scheme: dark;
+  overflow-x: clip;
 }
 
 body {
@@ -108,6 +109,7 @@ body {
   color: var(--text-main);
   background-color: var(--bg-base);
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 img,
@@ -198,16 +200,17 @@ h3 {
   font-family: var(--font-display);
   margin: 0;
   letter-spacing: -0.025em;
+  overflow-wrap: break-word;
 }
 
 h1 {
-  font-size: clamp(30px, 4vw, 50px);
-  line-height: 1.12;
+  font-size: clamp(22px, 4vw, 50px);
+  line-height: 1.15;
   font-weight: 700;
 }
 
 h2 {
-  font-size: clamp(24px, 3vw, 36px);
+  font-size: clamp(20px, 3vw, 36px);
   line-height: 1.2;
   font-weight: 600;
 }
@@ -1178,11 +1181,16 @@ textarea:focus-visible {
   display: none;
 }
 
-.mobile-drawer a {
+.mobile-drawer a:not(.btn) {
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 18px;
   padding: 8px 0;
   border-bottom: 1px solid var(--border-subtle);
+}
+
+.mobile-drawer .btn {
+  width: 100%;
+  font-size: 15px;
 }
 
 /* Cookie Consent Banner & Modal (Dark Theme) */
@@ -1309,6 +1317,15 @@ textarea:focus-visible {
 }
 
 /* Responsive */
+.hero-grid > *,
+.calc-box > *,
+.contacts-grid > *,
+.bento-grid > *,
+.metrics-grid > *,
+.footer-grid > * {
+  min-width: 0;
+}
+
 @media (max-width: 1024px) {
   .hero-grid,
   .calc-box,
@@ -1375,6 +1392,82 @@ textarea:focus-visible {
   .hero-form-card,
   .location-card {
     padding: 20px;
+  }
+
+  .header-inner {
+    gap: 10px;
+  }
+
+  .brand-logo-img {
+    height: 36px;
+  }
+
+  .header-phone {
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  .section-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cookie-banner {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 16px;
+    max-width: calc(100vw - 24px);
+  }
+
+  .cookie-inner p {
+    flex-basis: 100%;
+  }
+
+  .cookie-actions {
+    width: 100%;
+  }
+
+  .cookie-actions .btn {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 21px;
+    line-height: 1.2;
+  }
+
+  .hero {
+    padding: 40px 0 56px;
+  }
+
+  .hero-lead {
+    font-size: 15px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-item {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 20px 16px;
+  }
+
+  .metric-item:last-child {
+    border-bottom: none;
+  }
+
+  .calc-pill {
+    width: 100%;
+    text-align: left;
+  }
+
+  .header-phone span {
+    font-size: 12px;
   }
 }
 
